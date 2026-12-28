@@ -1,6 +1,6 @@
 id: theme-jackett-themepark-plex
-name: Theme.Park Plex
-description: Theme.Park Plex theme for Jackett.
+name: Jackett Plex
+description: Plex theme for Jackett.
 category: themes
 kind: theme
 app: jackett

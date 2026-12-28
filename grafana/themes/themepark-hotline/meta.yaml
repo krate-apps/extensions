@@ -1,6 +1,6 @@
 id: theme-grafana-themepark-hotline
-name: Theme.Park Hotline
-description: Theme.Park Hotline theme for Grafana.
+name: Grafana Hotline
+description: Hotline theme for Grafana.
 category: themes
 kind: theme
 app: grafana

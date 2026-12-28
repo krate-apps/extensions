@@ -1,6 +1,6 @@
 id: theme-grafana-themepark-dark
-name: Theme.Park Dark
-description: Theme.Park Dark theme for Grafana.
+name: Grafana Dark
+description: Dark theme for Grafana.
 category: themes
 kind: theme
 app: grafana

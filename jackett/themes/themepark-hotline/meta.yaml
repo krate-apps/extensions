@@ -1,6 +1,6 @@
 id: theme-jackett-themepark-hotline
-name: Theme.Park Hotline
-description: Theme.Park Hotline theme for Jackett.
+name: Jackett Hotline
+description: Hotline theme for Jackett.
 category: themes
 kind: theme
 app: jackett

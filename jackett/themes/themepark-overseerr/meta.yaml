@@ -1,6 +1,6 @@
 id: theme-jackett-themepark-overseerr
-name: Theme.Park Overseerr
-description: Theme.Park Overseerr theme for Jackett.
+name: Jackett Overseerr
+description: Overseerr theme for Jackett.
 category: themes
 kind: theme
 app: jackett

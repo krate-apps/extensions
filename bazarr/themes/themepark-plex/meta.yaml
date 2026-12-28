@@ -1,6 +1,6 @@
 id: theme-bazarr-themepark-plex
-name: Theme.Park Plex
-description: Theme.Park Plex theme for Bazarr.
+name: Bazarr Plex
+description: Plex theme for Bazarr.
 category: themes
 kind: theme
 app: bazarr

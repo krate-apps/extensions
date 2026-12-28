@@ -1,6 +1,6 @@
 id: theme-jellyfin-themepark-plex
-name: Theme.Park Plex
-description: Theme.Park Plex theme for Jellyfin.
+name: Jellyfin Plex
+description: Plex theme for Jellyfin.
 category: themes
 kind: theme
 app: jellyfin

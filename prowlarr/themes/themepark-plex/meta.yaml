@@ -1,6 +1,6 @@
 id: theme-prowlarr-themepark-plex
-name: Theme.Park Plex
-description: Theme.Park Plex theme for Prowlarr.
+name: Prowlarr Plex
+description: Plex theme for Prowlarr.
 category: themes
 kind: theme
 app: prowlarr

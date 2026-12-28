@@ -1,6 +1,6 @@
 id: theme-grafana-themepark-plex
-name: Theme.Park Plex
-description: Theme.Park Plex theme for Grafana.
+name: Grafana Plex
+description: Plex theme for Grafana.
 category: themes
 kind: theme
 app: grafana

@@ -1,6 +1,6 @@
 id: theme-grafana-themepark-overseerr
-name: Theme.Park Overseerr
-description: Theme.Park Overseerr theme for Grafana.
+name: Grafana Overseerr
+description: Overseerr theme for Grafana.
 category: themes
 kind: theme
 app: grafana

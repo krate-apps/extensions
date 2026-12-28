@@ -1,6 +1,6 @@
 id: theme-grafana-themepark-space-gray
-name: Theme.Park Space Gray
-description: Theme.Park Space Gray theme for Grafana.
+name: Grafana Space Gray
+description: Space Gray theme for Grafana.
 category: themes
 kind: theme
 app: grafana

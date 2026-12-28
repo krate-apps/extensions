@@ -1,6 +1,6 @@
 id: theme-jellyfin-themepark-organizr
-name: Theme.Park Organizr
-description: Theme.Park Organizr theme for Jellyfin.
+name: Jellyfin Organizr
+description: Organizr theme for Jellyfin.
 category: themes
 kind: theme
 app: jellyfin

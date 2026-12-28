@@ -1,6 +1,6 @@
 id: theme-grafana-themepark-nord
-name: Theme.Park Nord
-description: Theme.Park Nord theme for Grafana.
+name: Grafana Nord
+description: Nord theme for Grafana.
 category: themes
 kind: theme
 app: grafana

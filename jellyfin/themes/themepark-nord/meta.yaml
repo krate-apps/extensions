@@ -1,6 +1,6 @@
 id: theme-jellyfin-themepark-nord
-name: Theme.Park Nord
-description: Theme.Park Nord theme for Jellyfin.
+name: Jellyfin Nord
+description: Nord theme for Jellyfin.
 category: themes
 kind: theme
 app: jellyfin

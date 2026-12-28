@@ -152,8 +152,8 @@ def write_meta(pack: Path, app: dict, palette: dict, sources: dict) -> None:
     source = f"https://github.com/{sources['repo']}"
     meta = {
         "id": f"theme-{app_id}-themepark-{palette_id}",
-        "name": f"Theme.Park {palette['name']}",
-        "description": f"Theme.Park {palette['name']} theme for {app['name']}.",
+        "name": f"{app['name']} {palette['name']}",
+        "description": f"{palette['name']} theme for {app['name']}.",
         "category": "themes",
         "kind": "theme",
         "app": app_id,
