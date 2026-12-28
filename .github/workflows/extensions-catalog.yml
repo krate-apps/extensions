@@ -1,0 +1,57 @@
+name: extensions-catalog
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: extensions-catalog-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install Python deps
+        run: python3 -m pip install --disable-pip-version-check pyyaml jsonschema
+
+      - name: Build and sign catalog
+        env:
+          KRATE_MANIFEST_KEY_APPLICATIONS: ${{ secrets.KRATE_MANIFEST_KEY_APPLICATIONS }}
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          python3 .github/scripts/extensions.py \
+            --extensions-dir . \
+            --output dist/EXTENSIONS_CATALOG.json
+          if [[ -z "${KRATE_MANIFEST_KEY_APPLICATIONS}" ]]; then
+            echo "ERROR: secret KRATE_MANIFEST_KEY_APPLICATIONS is required" >&2
+            exit 1
+          fi
+          export KRATE_MANIFEST_PRIVATE_KEY="${KRATE_MANIFEST_KEY_APPLICATIONS}"
+          python3 .github/scripts/sign_app.py dist/EXTENSIONS_CATALOG.json
+
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          day="$(date -u +%Y%m%d)"
+          tag="extensions-${day}"
+          if gh release view "${tag}" >/dev/null 2>&1; then
+            tag="extensions-${day}-${GITHUB_SHA::7}"
+          fi
+          gh release create "${tag}" \
+            --title "Extensions ${tag#extensions-}" \
+            --notes "Signed EXTENSIONS_CATALOG.json for App Store extensions and themes." \
+            dist/EXTENSIONS_CATALOG.json
