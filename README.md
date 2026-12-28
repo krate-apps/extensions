@@ -54,7 +54,7 @@ ruTorrent **plugins** (`ext-rutorrent-*`) are admin-only. Themes are available t
 | `<app>/themes/themepark-*` | Theme.Park palettes for KRATE apps  |
 | `rutorrent/sources.yaml` | Upstream GitHub sources used for sync |
 | `themepark/sources.yaml` | Theme.Park apps and official palettes |
-| `.github/`               | Sync workflow and catalog releases    |
+| `.github/`               | Upstream sync workflow and catalog releases |
 
 Each installable folder contains `meta.yaml` (`id`, `category`, `pack_path`, `require`, `admin_only`).
 
@@ -105,7 +105,18 @@ Links point to the **official upstream repository** for each add-on (not to this
 
 Official [Theme.Park](https://github.com/themepark-dev/theme.park) palettes are packaged for every KRATE catalog app that Theme.Park supports. Each palette is a separate folder (`theme-<app>-themepark-<palette>`). CSS paths are rewritten so the pack can be served locally. Install copies the folder; activation stays a separate step.
 
-Regenerate the packs with:
+## Automatic updates
+
+Every Monday at 06:00 UTC, and whenever the source lists or sync scripts change, `.github/workflows/upstream-sync.yml`:
+
+1. Refreshes ruTorrent plugins and themes from [`rutorrent/sources.yaml`](rutorrent/sources.yaml)
+2. Refreshes official Theme.Park palettes from [`themepark/sources.yaml`](themepark/sources.yaml)
+3. Refreshes Krate client themes from [`krate-apps/krate-theme`](https://github.com/krate-apps/krate-theme)
+4. Commits the result on `develop`, then opens or merges the `develop` → `main` pull request
+
+A push to `main` publishes the signed `EXTENSIONS_CATALOG.json` release. Krate client themes are also synced after a successful `krate-theme` CI run.
+
+Regenerate Theme.Park packs by hand with:
 
 ```bash
 python3 .github/scripts/sync-themepark.py
