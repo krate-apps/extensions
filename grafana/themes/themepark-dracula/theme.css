@@ -1,0 +1,3 @@
+/* Theme.Park dracula for grafana. Activation is a separate step. */
+@import url("css/theme-options/dracula.css");
+@import url("css/base/grafana/grafana-base.css");

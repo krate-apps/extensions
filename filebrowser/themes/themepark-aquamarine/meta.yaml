@@ -1,0 +1,16 @@
+id: theme-filebrowser-themepark-aquamarine
+name: Theme.Park Aquamarine
+description: Theme.Park Aquamarine theme for Filebrowser.
+category: themes
+kind: theme
+app: filebrowser
+pack_path: filebrowser/themes/themepark-aquamarine
+admin_only: false
+require: filebrowser
+tier: free
+install_mode: local
+logo: /applications/core/filebrowser/filebrowser.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

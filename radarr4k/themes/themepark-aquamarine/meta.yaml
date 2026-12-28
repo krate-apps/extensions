@@ -1,0 +1,16 @@
+id: theme-radarr4k-themepark-aquamarine
+name: Theme.Park Aquamarine
+description: Theme.Park Aquamarine theme for Radarr4K.
+category: themes
+kind: theme
+app: radarr4k
+pack_path: radarr4k/themes/themepark-aquamarine
+admin_only: false
+require: radarr4k
+tier: free
+install_mode: local
+logo: /applications/core/radarr4k/radarr4k.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

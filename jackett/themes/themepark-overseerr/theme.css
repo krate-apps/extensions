@@ -1,0 +1,3 @@
+/* Theme.Park overseerr for jackett. Activation is a separate step. */
+@import url("css/theme-options/overseerr.css");
+@import url("css/base/jackett/jackett-base.css");

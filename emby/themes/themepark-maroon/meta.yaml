@@ -1,0 +1,16 @@
+id: theme-emby-themepark-maroon
+name: Theme.Park Maroon
+description: Theme.Park Maroon theme for Emby.
+category: themes
+kind: theme
+app: emby
+pack_path: emby/themes/themepark-maroon
+admin_only: false
+require: emby
+tier: free
+install_mode: local
+logo: /applications/core/emby/emby.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

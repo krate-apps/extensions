@@ -1,0 +1,16 @@
+id: theme-audiobookshelf-themepark-organizr
+name: Theme.Park Organizr
+description: Theme.Park Organizr theme for Audiobookshelf.
+category: themes
+kind: theme
+app: audiobookshelf
+pack_path: audiobookshelf/themes/themepark-organizr
+admin_only: false
+require: audiobookshelf
+tier: free
+install_mode: local
+logo: /applications/core/audiobookshelf/audiobookshelf.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

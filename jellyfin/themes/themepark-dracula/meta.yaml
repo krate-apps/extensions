@@ -1,0 +1,16 @@
+id: theme-jellyfin-themepark-dracula
+name: Theme.Park Dracula
+description: Theme.Park Dracula theme for Jellyfin.
+category: themes
+kind: theme
+app: jellyfin
+pack_path: jellyfin/themes/themepark-dracula
+admin_only: false
+require: jellyfin
+tier: free
+install_mode: local
+logo: /applications/core/jellyfin/jellyfin.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

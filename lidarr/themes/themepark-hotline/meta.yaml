@@ -1,0 +1,16 @@
+id: theme-lidarr-themepark-hotline
+name: Theme.Park Hotline
+description: Theme.Park Hotline theme for Lidarr.
+category: themes
+kind: theme
+app: lidarr
+pack_path: lidarr/themes/themepark-hotline
+admin_only: false
+require: lidarr
+tier: free
+install_mode: local
+logo: /applications/core/lidarr/lidarr.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

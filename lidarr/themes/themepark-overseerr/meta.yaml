@@ -1,0 +1,16 @@
+id: theme-lidarr-themepark-overseerr
+name: Theme.Park Overseerr
+description: Theme.Park Overseerr theme for Lidarr.
+category: themes
+kind: theme
+app: lidarr
+pack_path: lidarr/themes/themepark-overseerr
+admin_only: false
+require: lidarr
+tier: free
+install_mode: local
+logo: /applications/core/lidarr/lidarr.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

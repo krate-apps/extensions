@@ -1,0 +1,16 @@
+id: theme-sonarr-themepark-dracula
+name: Theme.Park Dracula
+description: Theme.Park Dracula theme for Sonarr.
+category: themes
+kind: theme
+app: sonarr
+pack_path: sonarr/themes/themepark-dracula
+admin_only: false
+require: sonarr
+tier: free
+install_mode: local
+logo: /applications/core/sonarr/sonarr.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

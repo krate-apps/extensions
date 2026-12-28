@@ -1,0 +1,16 @@
+id: theme-prowlarr-themepark-dracula
+name: Theme.Park Dracula
+description: Theme.Park Dracula theme for Prowlarr.
+category: themes
+kind: theme
+app: prowlarr
+pack_path: prowlarr/themes/themepark-dracula
+admin_only: false
+require: prowlarr
+tier: free
+install_mode: local
+logo: /applications/core/prowlarr/prowlarr.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

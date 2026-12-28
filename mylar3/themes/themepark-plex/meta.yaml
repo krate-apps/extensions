@@ -1,0 +1,16 @@
+id: theme-mylar3-themepark-plex
+name: Theme.Park Plex
+description: Theme.Park Plex theme for Mylar3.
+category: themes
+kind: theme
+app: mylar3
+pack_path: mylar3/themes/themepark-plex
+admin_only: false
+require: mylar3
+tier: free
+install_mode: local
+logo: /applications/community/mylar3/mylar3.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

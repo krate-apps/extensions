@@ -1,0 +1,16 @@
+id: theme-rutorrent-themepark-nord
+name: Theme.Park Nord
+description: Theme.Park Nord theme for ruTorrent.
+category: themes
+kind: theme
+app: rutorrent
+pack_path: rutorrent/themes/themepark-nord
+admin_only: false
+require: rutorrent
+tier: free
+install_mode: local
+logo: /applications/core/rutorrent/rutorrent.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

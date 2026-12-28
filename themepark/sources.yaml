@@ -1,0 +1,163 @@
+repo: themepark-dev/theme.park
+branch: master
+license: MIT
+homepage: https://theme-park.dev
+documentation: https://docs.theme-park.dev
+
+palettes:
+  - id: aquamarine
+    name: Aquamarine
+  - id: dark
+    name: Dark
+  - id: dracula
+    name: Dracula
+  - id: hotline
+    name: Hotline
+  - id: hotpink
+    name: Hotpink
+  - id: maroon
+    name: Maroon
+  - id: nord
+    name: Nord
+  - id: organizr
+    name: Organizr
+  - id: overseerr
+    name: Overseerr
+  - id: plex
+    name: Plex
+  - id: space-gray
+    name: Space Gray
+
+apps:
+  - id: audiobookshelf
+    name: Audiobookshelf
+    css: audiobookshelf
+    logo: /applications/core/audiobookshelf/audiobookshelf.png
+  - id: bazarr
+    name: Bazarr
+    css: bazarr
+    logo: /applications/core/bazarr/bazarr.png
+  - id: bazarr4k
+    name: Bazarr4K
+    css: bazarr
+    logo: /applications/core/bazarr4k/bazarr4k.png
+  - id: deluge
+    name: Deluge
+    css: deluge
+    logo: /applications/core/deluge/deluge.png
+  - id: duplicati
+    name: Duplicati
+    css: duplicati
+    logo: /applications/core/duplicati/duplicati.svg
+  - id: emby
+    name: Emby
+    css: emby
+    logo: /applications/core/emby/emby.png
+  - id: filebrowser
+    name: Filebrowser
+    css: filebrowser
+    logo: /applications/core/filebrowser/filebrowser.png
+  - id: flood
+    name: Flood
+    css: flood
+    logo: /applications/core/flood/flood.png
+  - id: grafana
+    name: Grafana
+    css: grafana
+    logo: /applications/custom/grafana/grafana.png
+  - id: jackett
+    name: Jackett
+    css: jackett
+    logo: /applications/community/jackett/jackett.png
+  - id: jellyfin
+    name: Jellyfin
+    css: jellyfin
+    logo: /applications/core/jellyfin/jellyfin.png
+  - id: lidarr
+    name: Lidarr
+    css: lidarr
+    logo: /applications/core/lidarr/lidarr.png
+  - id: mylar3
+    name: Mylar3
+    css: mylar3
+    logo: /applications/community/mylar3/mylar3.png
+  - id: nzbget
+    name: NZBGet
+    css: nzbget
+    logo: /applications/core/nzbget/nzbget.png
+  - id: nzbhydra2
+    name: NZBHydra2
+    css: nzbhydra2
+    logo: /applications/core/nzbhydra2/nzbhydra2.png
+  - id: ombi
+    name: Ombi
+    css: ombi
+    logo: /applications/core/ombi/ombi.png
+  - id: plex
+    name: Plex
+    css: plex
+    logo: /applications/core/plex/plex.png
+  - id: prowlarr
+    name: Prowlarr
+    css: prowlarr
+    logo: /applications/core/prowlarr/prowlarr.png
+  - id: qbittorrent
+    name: qBittorrent
+    css: qbittorrent
+    logo: /applications/core/qbittorrent/qbittorrent.png
+  - id: radarr
+    name: Radarr
+    css: radarr
+    logo: /applications/core/radarr/radarr.png
+  - id: radarr4k
+    name: Radarr4K
+    css: radarr
+    logo: /applications/core/radarr4k/radarr4k.png
+  - id: requestrr
+    name: Requestrr
+    css: requestrr
+    logo: /applications/community/requestrr/requestrr.png
+  - id: resilio-sync
+    name: Resilio Sync
+    css: resilio-sync
+    logo: /applications/community/resilio-sync/resilio-sync.png
+  - id: rutorrent
+    name: ruTorrent
+    css: rutorrent
+    logo: /applications/core/rutorrent/rutorrent.png
+  - id: sabnzbd
+    name: Sabnzbd
+    css: sabnzbd
+    logo: /applications/core/sabnzbd/sabnzbd.png
+  - id: seerr
+    name: Seerr
+    css: overseerr
+    logo: /applications/core/seerr/seerr.png
+  - id: sonarr
+    name: Sonarr
+    css: sonarr
+    logo: /applications/core/sonarr/sonarr.png
+  - id: sonarr-naacky
+    name: Sonarr (Snaacky)
+    css: sonarr
+    logo: /applications/community/sonarr-naacky/sonarr-naacky.png
+  - id: sonarr4k
+    name: Sonarr4K
+    css: sonarr
+    logo: /applications/core/sonarr4k/sonarr4k.png
+  - id: tautulli
+    name: Tautulli
+    css: tautulli
+    logo: /applications/core/tautulli/tautulli.png
+  - id: thelounge
+    name: The Lounge
+    css: thelounge
+    logo: /applications/community/thelounge/thelounge.svg
+  - id: transmission
+    name: Transmission
+    css: transmission
+    logo: /applications/core/transmission/transmission.png
+  - id: whisparr
+    name: Whisparr
+    css: whisparr
+    logo: /applications/core/whisparr/whisparr.png

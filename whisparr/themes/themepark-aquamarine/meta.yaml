@@ -1,0 +1,16 @@
+id: theme-whisparr-themepark-aquamarine
+name: Theme.Park Aquamarine
+description: Theme.Park Aquamarine theme for Whisparr.
+category: themes
+kind: theme
+app: whisparr
+pack_path: whisparr/themes/themepark-aquamarine
+admin_only: false
+require: whisparr
+tier: free
+install_mode: local
+logo: /applications/core/whisparr/whisparr.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

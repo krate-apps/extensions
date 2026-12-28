@@ -1,0 +1,3 @@
+/* Theme.Park dracula for jackett. Activation is a separate step. */
+@import url("css/theme-options/dracula.css");
+@import url("css/base/jackett/jackett-base.css");

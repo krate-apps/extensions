@@ -1,0 +1,16 @@
+id: theme-radarr-themepark-maroon
+name: Theme.Park Maroon
+description: Theme.Park Maroon theme for Radarr.
+category: themes
+kind: theme
+app: radarr
+pack_path: radarr/themes/themepark-maroon
+admin_only: false
+require: radarr
+tier: free
+install_mode: local
+logo: /applications/core/radarr/radarr.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

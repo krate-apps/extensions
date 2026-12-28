@@ -1,0 +1,3 @@
+/* Theme.Park plex for jellyfin. Activation is a separate step. */
+@import url("css/theme-options/plex.css");
+@import url("css/base/jellyfin/jellyfin-base.css");

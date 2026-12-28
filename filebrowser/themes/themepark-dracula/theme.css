@@ -1,0 +1,3 @@
+/* Theme.Park dracula for filebrowser. Activation is a separate step. */
+@import url("css/theme-options/dracula.css");
+@import url("css/base/filebrowser/filebrowser-base.css");

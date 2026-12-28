@@ -1,0 +1,16 @@
+id: theme-grafana-themepark-nord
+name: Theme.Park Nord
+description: Theme.Park Nord theme for Grafana.
+category: themes
+kind: theme
+app: grafana
+pack_path: grafana/themes/themepark-nord
+admin_only: false
+require: grafana
+tier: free
+install_mode: local
+logo: /applications/custom/grafana/grafana.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

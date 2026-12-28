@@ -1,0 +1,3 @@
+/* Theme.Park dark for jellyfin. Activation is a separate step. */
+@import url("css/theme-options/dark.css");
+@import url("css/base/jellyfin/jellyfin-base.css");

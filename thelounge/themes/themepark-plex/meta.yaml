@@ -1,0 +1,16 @@
+id: theme-thelounge-themepark-plex
+name: Theme.Park Plex
+description: Theme.Park Plex theme for The Lounge.
+category: themes
+kind: theme
+app: thelounge
+pack_path: thelounge/themes/themepark-plex
+admin_only: false
+require: thelounge
+tier: free
+install_mode: local
+logo: /applications/community/thelounge/thelounge.svg
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

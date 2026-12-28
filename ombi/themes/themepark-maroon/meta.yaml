@@ -1,0 +1,16 @@
+id: theme-ombi-themepark-maroon
+name: Theme.Park Maroon
+description: Theme.Park Maroon theme for Ombi.
+category: themes
+kind: theme
+app: ombi
+pack_path: ombi/themes/themepark-maroon
+admin_only: false
+require: ombi
+tier: free
+install_mode: local
+logo: /applications/core/ombi/ombi.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

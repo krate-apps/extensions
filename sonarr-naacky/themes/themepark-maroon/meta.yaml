@@ -1,0 +1,16 @@
+id: theme-sonarr-naacky-themepark-maroon
+name: Theme.Park Maroon
+description: Theme.Park Maroon theme for Sonarr (Snaacky).
+category: themes
+kind: theme
+app: sonarr-naacky
+pack_path: sonarr-naacky/themes/themepark-maroon
+admin_only: false
+require: sonarr-naacky
+tier: free
+install_mode: local
+logo: /applications/community/sonarr-naacky/sonarr-naacky.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

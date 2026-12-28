@@ -1,0 +1,3 @@
+/* Theme.Park nord for sonarr. Activation is a separate step. */
+@import url("css/theme-options/nord.css");
+@import url("css/base/sonarr/sonarr-v5-base.css");

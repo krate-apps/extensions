@@ -1,0 +1,16 @@
+id: theme-nzbget-themepark-plex
+name: Theme.Park Plex
+description: Theme.Park Plex theme for NZBGet.
+category: themes
+kind: theme
+app: nzbget
+pack_path: nzbget/themes/themepark-plex
+admin_only: false
+require: nzbget
+tier: free
+install_mode: local
+logo: /applications/core/nzbget/nzbget.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

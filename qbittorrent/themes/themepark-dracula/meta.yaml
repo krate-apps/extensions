@@ -1,0 +1,16 @@
+id: theme-qbittorrent-themepark-dracula
+name: Theme.Park Dracula
+description: Theme.Park Dracula theme for qBittorrent.
+category: themes
+kind: theme
+app: qbittorrent
+pack_path: qbittorrent/themes/themepark-dracula
+admin_only: false
+require: qbittorrent
+tier: free
+install_mode: local
+logo: /applications/core/qbittorrent/qbittorrent.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park
