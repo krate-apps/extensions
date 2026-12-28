@@ -1,0 +1,15 @@
+id: ext-rutorrent-autodl-irssi
+name: autodl-irssi
+description: Adds autodl-irssi controls to ruTorrent so you can watch IRC announcements and set download filters from the web interface.
+category: extensions
+kind: ext
+app: rutorrent
+pack_path: rutorrent/ext/autodl-irssi
+admin_only: true
+require: rutorrent
+tier: free
+install_mode: local
+links:
+  homepage: https://github.com/autodl-community/autodl-rutorrent
+  documentation: https://runkrate.com/docs
+  source: https://github.com/autodl-community/autodl-rutorrent

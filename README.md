@@ -20,9 +20,9 @@
 
 # Extensions
 
-Optional **third-party plugins and themes** packaged for KRATE applications. Today this repository focuses on **ruTorrent** add-ons: plugins under `rutorrent/ext/` and themes under `rutorrent/themes/`.
+Optional **third-party plugins and themes** packaged for KRATE applications. Each item ships a `meta.yaml` so the App Store can list it under **extensions** or **themes**.
 
-KRATE syncs upstream trees (see [`rutorrent/sources.yaml`](rutorrent/sources.yaml)), applies packaging metadata, and publishes installable artifacts for hosts that already have the matching app (e.g. ruTorrent). This material is **not** part of the core `krate` `.deb`.
+KRATE syncs upstream trees (see [`rutorrent/sources.yaml`](rutorrent/sources.yaml)) and applies packaging metadata. Hosts download **one folder** per install (`zen extensions add <user> <id>`) from the `main` branch. The App Store listing comes from the signed `EXTENSIONS_CATALOG.json` asset on `extensions-*` GitHub releases. This material is **not** part of the core `krate` `.deb`.
 
 **This project has no affiliation with the upstream maintainers of these plugins or themes.** We only redistribute and package them for convenience on KRATE. Each extension keeps **its own upstream license** — there is no single license for the vendored trees. Packaging scripts and KRATE metadata in this repo are under [AGPL-3.0](LICENSE); see also [`rutorrent/THIRD_PARTY_NOTICES.md`](rutorrent/THIRD_PARTY_NOTICES.md).
 
@@ -30,7 +30,16 @@ KRATE syncs upstream trees (see [`rutorrent/sources.yaml`](rutorrent/sources.yam
 
 Do **not** clone this repository to install KRATE. Usable releases come only from [`runkrate/krate`](https://github.com/runkrate/krate).
 
-Follow the install instructions in the [`runkrate/krate` README](https://github.com/runkrate/krate#install). Install the target app first (e.g. ruTorrent), then add extensions from [this repo’s releases](https://github.com/krate-apps/extensions/releases) as described in the [docs](https://runkrate.com/docs).
+Follow the install instructions in the [`runkrate/krate` README](https://github.com/runkrate/krate#install). Install the target app first (e.g. ruTorrent), then add an extension or theme from the App Store, or with:
+
+```bash
+zen extensions add <user> ext-rutorrent-filemanager
+zen extensions add <user> theme-qbittorrent-krate
+```
+
+Install copies the folder into place. Activation is a separate step.
+
+ruTorrent **plugins** (`ext-rutorrent-*`) are admin-only. Themes are available to the user who has the matching client.
 
 ## What this repository contains
 
@@ -38,8 +47,14 @@ Follow the install instructions in the [`runkrate/krate` README](https://github.
 | ------------------------ | ------------------------------------- |
 | `rutorrent/ext/`         | Vendored ruTorrent plugins            |
 | `rutorrent/themes/`      | Vendored ruTorrent themes             |
+| `qbittorrent/themes/`    | Krate theme for qBittorrent           |
+| `flood/themes/`          | Krate theme for Flood                 |
+| `deluge/themes/`         | Krate theme for Deluge                |
+| `transmission/themes/`   | Krate theme for Transmission          |
 | `rutorrent/sources.yaml` | Upstream GitHub sources used for sync |
-| `.github/`               | Sync / pack workflows                 |
+| `.github/`               | Sync workflow and catalog releases    |
+
+Each installable folder contains `meta.yaml` (`id`, `category`, `pack_path`, `require`, `admin_only`).
 
 ## Listed extensions (upstream)
 

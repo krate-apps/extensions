@@ -1,0 +1,15 @@
+id: theme-flood-krate
+name: Krate (flood)
+description: Krate theme for Flood — Dark, Light and Auto (HarmonyUI).
+category: themes
+kind: theme
+app: flood
+pack_path: flood/themes
+admin_only: false
+require: flood
+tier: free
+install_mode: local
+links:
+  homepage: https://github.com/krate-apps/krate-theme
+  documentation: https://runkrate.com/docs
+  source: https://github.com/krate-apps/krate-theme

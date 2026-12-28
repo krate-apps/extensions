@@ -1,0 +1,15 @@
+id: ext-rutorrent-mobile
+name: mobile
+description: Krate mobile UI for ruTorrent (app shell). Replaces the bundled mobile plugin on KRATE hosts.
+category: extensions
+kind: ext
+app: rutorrent
+pack_path: rutorrent/ext/mobile
+admin_only: true
+require: rutorrent
+tier: free
+install_mode: local
+links:
+  homepage: https://github.com/krate-apps/ruTorrent-Mobile
+  documentation: https://runkrate.com/docs
+  source: https://github.com/krate-apps/ruTorrent-Mobile

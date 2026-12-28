@@ -1,0 +1,15 @@
+id: ext-rutorrent-qb-filemanager
+name: qb-filemanager
+description: File Manager plugin.
+category: extensions
+kind: ext
+app: rutorrent
+pack_path: rutorrent/ext/qb-filemanager
+admin_only: true
+require: rutorrent
+tier: free
+install_mode: local
+links:
+  homepage: https://github.com/QuickBox/rutorrent_filemanager
+  documentation: https://runkrate.com/docs
+  source: https://github.com/QuickBox/rutorrent_filemanager

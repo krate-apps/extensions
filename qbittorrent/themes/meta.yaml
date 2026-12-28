@@ -1,0 +1,15 @@
+id: theme-qbittorrent-krate
+name: Krate (qbittorrent)
+description: Krate theme for qBittorrent WebUI — Dark, Light and Auto (HarmonyUI).
+category: themes
+kind: theme
+app: qbittorrent
+pack_path: qbittorrent/themes
+admin_only: false
+require: qbittorrent
+tier: free
+install_mode: local
+links:
+  homepage: https://github.com/krate-apps/krate-theme
+  documentation: https://runkrate.com/docs
+  source: https://github.com/krate-apps/krate-theme

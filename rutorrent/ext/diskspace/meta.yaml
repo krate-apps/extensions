@@ -1,0 +1,15 @@
+id: ext-rutorrent-diskspace
+name: diskspace
+description: This plugin adds an easy to read disk meter to the bottom bar.
+category: extensions
+kind: ext
+app: rutorrent
+pack_path: rutorrent/ext/diskspace
+admin_only: true
+require: rutorrent
+tier: free
+install_mode: local
+links:
+  homepage: https://github.com/Novik/ruTorrent
+  documentation: https://runkrate.com/docs
+  source: https://github.com/Novik/ruTorrent

@@ -65,18 +65,3 @@ jobs:
           EOF
           )"
           fi
-
-      - name: Release tag
-        if: github.event_name == 'push'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          ver="rutorrent-$(date -u +%Y.%m.%d)-${GITHUB_SHA::7}"
-          git tag -f "${ver}"
-          git push -f origin "${ver}"
-          tar -czf /tmp/rutorrent-pack.tar.gz -C rutorrent ext themes
-          gh release create "${ver}" \
-            --title "ruTorrent pack ${ver}" \
-            --notes "Plugins in ext/, themes in themes/. Deploy via zen software add <username> rutorrent." \
-            /tmp/rutorrent-pack.tar.gz \
-            || gh release upload "${ver}" /tmp/rutorrent-pack.tar.gz --clobber

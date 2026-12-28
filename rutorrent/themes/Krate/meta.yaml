@@ -1,0 +1,15 @@
+id: theme-rutorrent-krate
+name: Krate
+description: Krate theme for ruTorrent — Dark, Light and Auto (HarmonyUI).
+category: themes
+kind: theme
+app: rutorrent
+pack_path: rutorrent/themes/Krate
+admin_only: false
+require: rutorrent
+tier: free
+install_mode: local
+links:
+  homepage: https://github.com/krate-apps/krate-torrent
+  documentation: https://runkrate.com/docs
+  source: https://github.com/krate-apps/krate-torrent

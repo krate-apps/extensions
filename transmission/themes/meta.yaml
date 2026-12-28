@@ -1,0 +1,15 @@
+id: theme-transmission-krate
+name: Krate (transmission)
+description: Krate theme for Transmission WebUI — Dark, Light and Auto (HarmonyUI).
+category: themes
+kind: theme
+app: transmission
+pack_path: transmission/themes
+admin_only: false
+require: transmission
+tier: free
+install_mode: local
+links:
+  homepage: https://github.com/krate-apps/krate-theme
+  documentation: https://runkrate.com/docs
+  source: https://github.com/krate-apps/krate-theme
