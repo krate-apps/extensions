@@ -66,7 +66,8 @@ def build_addon(pack_dir: Path, root: Path) -> dict:
     if install_mode not in ("local", "remote"):
         install_mode = "local"
     desc = str(meta.get("description") or f"{name} add-on.")
-    logo = str(meta.get("logo") or f"/applications/community/{app_id}.png")
+    parent_logo = f"/applications/core/{app}/{app}.png" if app else ""
+    logo = str(meta.get("logo") or parent_logo or f"/applications/community/{app_id}.png")
     links = normalize_links(meta.get("links") if isinstance(meta.get("links"), dict) else {})
     admin_only = bool(meta.get("admin_only")) if "admin_only" in meta else (kind == "ext" and app == "rutorrent")
     return {
