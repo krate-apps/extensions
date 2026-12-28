@@ -1,6 +1,6 @@
 id: ext-rutorrent-autodl-irssi
 name: autodl-irssi
-description: "[autodl-rutorrent](https://github.com/autodl-community/autodl-rutorrent) is a plugin for ruTorrent to monitor and configure [autodl-irssi](https://github.com/autodl-community/autod"
+description: Adds autodl-irssi controls to ruTorrent so you can watch IRC announcements and set download filters from the web interface.
 category: extensions
 kind: ext
 app: rutorrent
