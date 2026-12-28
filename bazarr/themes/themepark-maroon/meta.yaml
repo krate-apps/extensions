@@ -1,0 +1,16 @@
+id: theme-bazarr-themepark-maroon
+name: Theme.Park Maroon
+description: Theme.Park Maroon theme for Bazarr.
+category: themes
+kind: theme
+app: bazarr
+pack_path: bazarr/themes/themepark-maroon
+admin_only: false
+require: bazarr
+tier: free
+install_mode: local
+logo: /applications/core/bazarr/bazarr.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

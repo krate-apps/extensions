@@ -1,0 +1,16 @@
+id: theme-sabnzbd-themepark-dracula
+name: Theme.Park Dracula
+description: Theme.Park Dracula theme for Sabnzbd.
+category: themes
+kind: theme
+app: sabnzbd
+pack_path: sabnzbd/themes/themepark-dracula
+admin_only: false
+require: sabnzbd
+tier: free
+install_mode: local
+logo: /applications/core/sabnzbd/sabnzbd.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

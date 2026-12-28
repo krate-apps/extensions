@@ -1,0 +1,3 @@
+/* Theme.Park plex for bazarr. Activation is a separate step. */
+@import url("css/theme-options/plex.css");
+@import url("css/base/bazarr/bazarr-base.css");

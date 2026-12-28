@@ -1,0 +1,16 @@
+id: theme-flood-themepark-nord
+name: Theme.Park Nord
+description: Theme.Park Nord theme for Flood.
+category: themes
+kind: theme
+app: flood
+pack_path: flood/themes/themepark-nord
+admin_only: false
+require: flood
+tier: free
+install_mode: local
+logo: /applications/core/flood/flood.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

@@ -1,0 +1,16 @@
+id: theme-sonarr4k-themepark-space-gray
+name: Theme.Park Space Gray
+description: Theme.Park Space Gray theme for Sonarr4K.
+category: themes
+kind: theme
+app: sonarr4k
+pack_path: sonarr4k/themes/themepark-space-gray
+admin_only: false
+require: sonarr4k
+tier: free
+install_mode: local
+logo: /applications/core/sonarr4k/sonarr4k.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

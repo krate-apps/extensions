@@ -1,0 +1,16 @@
+id: theme-requestrr-themepark-space-gray
+name: Theme.Park Space Gray
+description: Theme.Park Space Gray theme for Requestrr.
+category: themes
+kind: theme
+app: requestrr
+pack_path: requestrr/themes/themepark-space-gray
+admin_only: false
+require: requestrr
+tier: free
+install_mode: local
+logo: /applications/community/requestrr/requestrr.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

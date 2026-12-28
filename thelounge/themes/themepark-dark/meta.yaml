@@ -1,0 +1,16 @@
+id: theme-thelounge-themepark-dark
+name: Theme.Park Dark
+description: Theme.Park Dark theme for The Lounge.
+category: themes
+kind: theme
+app: thelounge
+pack_path: thelounge/themes/themepark-dark
+admin_only: false
+require: thelounge
+tier: free
+install_mode: local
+logo: /applications/community/thelounge/thelounge.svg
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

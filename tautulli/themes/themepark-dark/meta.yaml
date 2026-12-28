@@ -1,0 +1,16 @@
+id: theme-tautulli-themepark-dark
+name: Theme.Park Dark
+description: Theme.Park Dark theme for Tautulli.
+category: themes
+kind: theme
+app: tautulli
+pack_path: tautulli/themes/themepark-dark
+admin_only: false
+require: tautulli
+tier: free
+install_mode: local
+logo: /applications/core/tautulli/tautulli.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

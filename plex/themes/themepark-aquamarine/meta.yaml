@@ -1,0 +1,16 @@
+id: theme-plex-themepark-aquamarine
+name: Theme.Park Aquamarine
+description: Theme.Park Aquamarine theme for Plex.
+category: themes
+kind: theme
+app: plex
+pack_path: plex/themes/themepark-aquamarine
+admin_only: false
+require: plex
+tier: free
+install_mode: local
+logo: /applications/core/plex/plex.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

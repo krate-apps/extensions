@@ -1,0 +1,16 @@
+id: theme-transmission-themepark-aquamarine
+name: Theme.Park Aquamarine
+description: Theme.Park Aquamarine theme for Transmission.
+category: themes
+kind: theme
+app: transmission
+pack_path: transmission/themes/themepark-aquamarine
+admin_only: false
+require: transmission
+tier: free
+install_mode: local
+logo: /applications/core/transmission/transmission.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

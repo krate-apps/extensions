@@ -1,0 +1,16 @@
+id: theme-bazarr-themepark-dracula
+name: Theme.Park Dracula
+description: Theme.Park Dracula theme for Bazarr.
+category: themes
+kind: theme
+app: bazarr
+pack_path: bazarr/themes/themepark-dracula
+admin_only: false
+require: bazarr
+tier: free
+install_mode: local
+logo: /applications/core/bazarr/bazarr.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

@@ -1,0 +1,16 @@
+id: theme-prowlarr-themepark-maroon
+name: Theme.Park Maroon
+description: Theme.Park Maroon theme for Prowlarr.
+category: themes
+kind: theme
+app: prowlarr
+pack_path: prowlarr/themes/themepark-maroon
+admin_only: false
+require: prowlarr
+tier: free
+install_mode: local
+logo: /applications/core/prowlarr/prowlarr.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

@@ -1,0 +1,16 @@
+id: theme-duplicati-themepark-hotpink
+name: Theme.Park Hotpink
+description: Theme.Park Hotpink theme for Duplicati.
+category: themes
+kind: theme
+app: duplicati
+pack_path: duplicati/themes/themepark-hotpink
+admin_only: false
+require: duplicati
+tier: free
+install_mode: local
+logo: /applications/core/duplicati/duplicati.svg
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

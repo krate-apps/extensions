@@ -1,0 +1,16 @@
+id: theme-prowlarr-themepark-space-gray
+name: Theme.Park Space Gray
+description: Theme.Park Space Gray theme for Prowlarr.
+category: themes
+kind: theme
+app: prowlarr
+pack_path: prowlarr/themes/themepark-space-gray
+admin_only: false
+require: prowlarr
+tier: free
+install_mode: local
+logo: /applications/core/prowlarr/prowlarr.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

@@ -1,0 +1,16 @@
+id: theme-jackett-themepark-space-gray
+name: Theme.Park Space Gray
+description: Theme.Park Space Gray theme for Jackett.
+category: themes
+kind: theme
+app: jackett
+pack_path: jackett/themes/themepark-space-gray
+admin_only: false
+require: jackett
+tier: free
+install_mode: local
+logo: /applications/community/jackett/jackett.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

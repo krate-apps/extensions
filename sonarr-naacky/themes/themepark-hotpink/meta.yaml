@@ -1,0 +1,16 @@
+id: theme-sonarr-naacky-themepark-hotpink
+name: Theme.Park Hotpink
+description: Theme.Park Hotpink theme for Sonarr (Snaacky).
+category: themes
+kind: theme
+app: sonarr-naacky
+pack_path: sonarr-naacky/themes/themepark-hotpink
+admin_only: false
+require: sonarr-naacky
+tier: free
+install_mode: local
+logo: /applications/community/sonarr-naacky/sonarr-naacky.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

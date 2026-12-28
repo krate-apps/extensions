@@ -1,0 +1,16 @@
+id: theme-qbittorrent-themepark-dark
+name: Theme.Park Dark
+description: Theme.Park Dark theme for qBittorrent.
+category: themes
+kind: theme
+app: qbittorrent
+pack_path: qbittorrent/themes/themepark-dark
+admin_only: false
+require: qbittorrent
+tier: free
+install_mode: local
+logo: /applications/core/qbittorrent/qbittorrent.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

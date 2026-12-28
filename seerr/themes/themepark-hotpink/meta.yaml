@@ -1,0 +1,16 @@
+id: theme-seerr-themepark-hotpink
+name: Theme.Park Hotpink
+description: Theme.Park Hotpink theme for Seerr.
+category: themes
+kind: theme
+app: seerr
+pack_path: seerr/themes/themepark-hotpink
+admin_only: false
+require: seerr
+tier: free
+install_mode: local
+logo: /applications/core/seerr/seerr.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

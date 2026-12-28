@@ -1,0 +1,16 @@
+id: theme-deluge-themepark-aquamarine
+name: Theme.Park Aquamarine
+description: Theme.Park Aquamarine theme for Deluge.
+category: themes
+kind: theme
+app: deluge
+pack_path: deluge/themes/themepark-aquamarine
+admin_only: false
+require: deluge
+tier: free
+install_mode: local
+logo: /applications/core/deluge/deluge.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

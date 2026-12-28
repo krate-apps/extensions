@@ -1,0 +1,16 @@
+id: theme-resilio-sync-themepark-plex
+name: Theme.Park Plex
+description: Theme.Park Plex theme for Resilio Sync.
+category: themes
+kind: theme
+app: resilio-sync
+pack_path: resilio-sync/themes/themepark-plex
+admin_only: false
+require: resilio-sync
+tier: free
+install_mode: local
+logo: /applications/community/resilio-sync/resilio-sync.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

@@ -1,0 +1,16 @@
+id: theme-flood-themepark-organizr
+name: Theme.Park Organizr
+description: Theme.Park Organizr theme for Flood.
+category: themes
+kind: theme
+app: flood
+pack_path: flood/themes/themepark-organizr
+admin_only: false
+require: flood
+tier: free
+install_mode: local
+logo: /applications/core/flood/flood.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park

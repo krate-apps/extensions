@@ -1,0 +1,16 @@
+id: theme-lidarr-themepark-plex
+name: Theme.Park Plex
+description: Theme.Park Plex theme for Lidarr.
+category: themes
+kind: theme
+app: lidarr
+pack_path: lidarr/themes/themepark-plex
+admin_only: false
+require: lidarr
+tier: free
+install_mode: local
+logo: /applications/core/lidarr/lidarr.png
+links:
+  homepage: https://theme-park.dev
+  documentation: https://docs.theme-park.dev
+  source: https://github.com/themepark-dev/theme.park
