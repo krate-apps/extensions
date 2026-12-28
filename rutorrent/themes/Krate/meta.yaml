@@ -10,6 +10,6 @@ require: rutorrent
 tier: free
 install_mode: local
 links:
-  homepage: https://github.com/krate-apps/extensions
+  homepage: https://github.com/krate-apps/krate-torrent
   documentation: https://runkrate.com/docs
-  source: https://github.com/krate-apps/extensions
+  source: https://github.com/krate-apps/krate-torrent

@@ -35,6 +35,33 @@ def normalize_links(raw: dict) -> dict:
     return out
 
 
+def github_url(repo: str) -> str:
+    repo = repo.strip().removeprefix("https://github.com/").removesuffix(".git")
+    return f"https://github.com/{repo}"
+
+
+def load_provenance(root: Path) -> dict[str, str]:
+    mapping = {
+        "rutorrent/ext/diskspace": "Novik/ruTorrent",
+        "rutorrent/themes/Krate": "krate-apps/krate-torrent",
+        "qbittorrent/themes": "krate-apps/krate-theme",
+        "flood/themes": "krate-apps/krate-theme",
+        "deluge/themes": "krate-apps/krate-theme",
+        "transmission/themes": "krate-apps/krate-theme",
+    }
+    sources_path = root / "rutorrent" / "sources.yaml"
+    if not sources_path.is_file():
+        return mapping
+    sources = load_yaml(sources_path)
+    for row in sources.get("plugins") or []:
+        if isinstance(row, dict) and row.get("target") and row.get("repo"):
+            mapping[f"rutorrent/ext/{row['target']}"] = str(row["repo"])
+    for row in sources.get("themes") or []:
+        if isinstance(row, dict) and row.get("target") and row.get("repo"):
+            mapping[f"rutorrent/themes/{row['target']}"] = str(row["repo"])
+    return mapping
+
+
 def discover(root: Path) -> list[Path]:
     if not root.is_dir():
         return []
@@ -46,7 +73,7 @@ def discover(root: Path) -> list[Path]:
     return found
 
 
-def build_addon(pack_dir: Path, root: Path) -> dict:
+def build_addon(pack_dir: Path, root: Path, provenance: dict[str, str] | None = None) -> dict:
     meta = load_yaml(pack_dir / "meta.yaml")
     app_id = str(meta.get("id") or pack_dir.name)
     name = str(meta.get("name") or app_id)
@@ -69,6 +96,11 @@ def build_addon(pack_dir: Path, root: Path) -> dict:
     parent_logo = f"/applications/core/{app}/{app}.png" if app else ""
     logo = str(meta.get("logo") or parent_logo or f"/applications/community/{app_id}.png")
     links = normalize_links(meta.get("links") if isinstance(meta.get("links"), dict) else {})
+    repo = (provenance or {}).get(pack_path)
+    if repo:
+        url = github_url(repo)
+        links["homepage"] = url
+        links["source"] = url
     admin_only = bool(meta.get("admin_only")) if "admin_only" in meta else (kind == "ext" and app == "rutorrent")
     return {
         "id": app_id,
@@ -110,7 +142,8 @@ def main() -> int:
     args = parser.parse_args()
 
     root = args.extensions_dir.resolve()
-    apps = [build_addon(pack_dir, root) for pack_dir in discover(root)]
+    provenance = load_provenance(root)
+    apps = [build_addon(pack_dir, root, provenance) for pack_dir in discover(root)]
     apps.sort(key=lambda item: item["id"])
     doc = {
         "generated_at": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
