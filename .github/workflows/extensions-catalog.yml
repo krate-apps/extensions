@@ -17,6 +17,9 @@ jobs:
     runs-on: ubuntu-latest
     container:
       image: debian:trixie
+    defaults:
+      run:
+        shell: bash
     steps:
       - name: Install signing and release tools
         run: |
@@ -25,6 +28,9 @@ jobs:
             git ca-certificates openssl python3 python3-yaml python3-jsonschema gh
 
       - uses: actions/checkout@v7
+
+      - name: Trust the checkout directory
+        run: git config --global --add safe.directory "${GITHUB_WORKSPACE}"
 
       - name: Require OpenSSL >= 3.5 (ML-DSA)
         run: |
