@@ -1,0 +1,15 @@
+id: theme-deluge-krate
+name: Krate (deluge)
+description: Krate theme for Deluge WebUI — Dark, Light and Auto (HarmonyUI).
+category: themes
+kind: theme
+app: deluge
+pack_path: deluge/themes
+admin_only: false
+require: deluge
+tier: free
+install_mode: local
+links:
+  homepage: https://github.com/krate-apps/extensions
+  documentation: https://runkrate.com/docs
+  source: https://github.com/krate-apps/krate-theme

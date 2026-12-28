@@ -1,0 +1,15 @@
+id: ext-rutorrent-trackerstatus
+name: trackerstatus
+description: "This plugin adds 'Tracker - Status' column to torrents list."
+category: extensions
+kind: ext
+app: rutorrent
+pack_path: rutorrent/ext/trackerstatus
+admin_only: true
+require: rutorrent
+tier: free
+install_mode: local
+links:
+  homepage: https://github.com/krate-apps/extensions
+  documentation: https://runkrate.com/docs
+  source: https://github.com/krate-apps/extensions

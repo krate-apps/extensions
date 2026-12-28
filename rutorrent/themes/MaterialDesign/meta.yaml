@@ -1,0 +1,15 @@
+id: theme-rutorrent-material-design
+name: MaterialDesign
+description: MaterialDesign theme for ruTorrent.
+category: themes
+kind: theme
+app: rutorrent
+pack_path: rutorrent/themes/MaterialDesign
+admin_only: false
+require: rutorrent
+tier: free
+install_mode: local
+links:
+  homepage: https://github.com/krate-apps/extensions
+  documentation: https://runkrate.com/docs
+  source: https://github.com/krate-apps/extensions

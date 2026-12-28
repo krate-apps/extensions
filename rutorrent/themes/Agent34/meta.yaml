@@ -1,0 +1,15 @@
+id: theme-rutorrent-agent34
+name: Agent34
+description: Agent34 theme for ruTorrent.
+category: themes
+kind: theme
+app: rutorrent
+pack_path: rutorrent/themes/Agent34
+admin_only: false
+require: rutorrent
+tier: free
+install_mode: local
+links:
+  homepage: https://github.com/krate-apps/extensions
+  documentation: https://runkrate.com/docs
+  source: https://github.com/krate-apps/extensions

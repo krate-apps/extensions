@@ -1,0 +1,15 @@
+id: ext-rutorrent-autodl-irssi
+name: autodl-irssi
+description: "[autodl-rutorrent](https://github.com/autodl-community/autodl-rutorrent) is a plugin for ruTorrent to monitor and configure [autodl-irssi](https://github.com/autodl-community/autod"
+category: extensions
+kind: ext
+app: rutorrent
+pack_path: rutorrent/ext/autodl-irssi
+admin_only: true
+require: rutorrent
+tier: free
+install_mode: local
+links:
+  homepage: https://github.com/krate-apps/extensions
+  documentation: https://runkrate.com/docs
+  source: https://github.com/krate-apps/extensions
