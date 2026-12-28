@@ -22,7 +22,7 @@
 
 Optional **third-party plugins and themes** packaged for KRATE applications. Each item ships a `meta.yaml` so the App Store can list it under **extensions** or **themes**.
 
-KRATE syncs upstream trees (see [`rutorrent/sources.yaml`](rutorrent/sources.yaml)) and applies packaging metadata. Hosts download **one folder** per install (`zen extensions add <user> <id>`) from the `main` branch. The App Store listing comes from the signed `EXTENSIONS_CATALOG.json` asset on `extensions-*` GitHub releases. This material is **not** part of the core `krate` `.deb`.
+KRATE syncs upstream trees (see [`rutorrent/sources.yaml`](rutorrent/sources.yaml) and [`themepark/sources.yaml`](themepark/sources.yaml)) and applies packaging metadata. Hosts download **one folder** per install (`zen extensions add <user> <id>`) from the `main` branch. The App Store listing comes from the signed `EXTENSIONS_CATALOG.json` asset on `extensions-*` GitHub releases. This material is **not** part of the core `krate` `.deb`.
 
 **This project has no affiliation with the upstream maintainers of these plugins or themes.** We only redistribute and package them for convenience on KRATE. Each extension keeps **its own upstream license** — there is no single license for the vendored trees. Packaging scripts and KRATE metadata in this repo are under [AGPL-3.0](LICENSE); see also [`rutorrent/THIRD_PARTY_NOTICES.md`](rutorrent/THIRD_PARTY_NOTICES.md).
 
@@ -51,7 +51,9 @@ ruTorrent **plugins** (`ext-rutorrent-*`) are admin-only. Themes are available t
 | `flood/themes/`          | Krate theme for Flood                 |
 | `deluge/themes/`         | Krate theme for Deluge                |
 | `transmission/themes/`   | Krate theme for Transmission          |
+| `<app>/themes/themepark-*` | Theme.Park palettes for KRATE apps  |
 | `rutorrent/sources.yaml` | Upstream GitHub sources used for sync |
+| `themepark/sources.yaml` | Theme.Park apps and official palettes |
 | `.github/`               | Sync workflow and catalog releases    |
 
 Each installable folder contains `meta.yaml` (`id`, `category`, `pack_path`, `require`, `admin_only`).
@@ -99,6 +101,16 @@ Links point to the **official upstream repository** for each add-on (not to this
 | `OblivionBlue`    | [InAnimaTe/rutorrent-themes](https://github.com/InAnimaTe/rutorrent-themes)                             |
 | `rtModern-Remix`  | [Teal-c/rtModern-Remix](https://github.com/Teal-c/rtModern-Remix)                                       |
 
+### Theme.Park (`<app>/themes/themepark-*`)
+
+Official [Theme.Park](https://github.com/themepark-dev/theme.park) palettes are packaged for every KRATE catalog app that Theme.Park supports. Each palette is a separate folder (`theme-<app>-themepark-<palette>`). CSS paths are rewritten so the pack can be served locally. Install copies the folder; activation stays a separate step.
+
+Regenerate the packs with:
+
+```bash
+python3 .github/scripts/sync-themepark.py
+```
+
 ## Useful links
 
 - [Documentation](https://runkrate.com/docs)
@@ -106,4 +118,4 @@ Links point to the **official upstream repository** for each add-on (not to this
 
 ## Contributing
 
-Want to add or update an extension pack? Prefer updating [`rutorrent/sources.yaml`](rutorrent/sources.yaml) and opening a pull request. Read the [contributing guide](https://github.com/runkrate/docs/blob/main/CONTRIBUTING.md) first. Product-wide bugs and ideas go to [hub](https://github.com/runkrate/hub).
+Want to add or update an extension pack? Prefer updating [`rutorrent/sources.yaml`](rutorrent/sources.yaml) or [`themepark/sources.yaml`](themepark/sources.yaml) and opening a pull request. Read the [contributing guide](https://github.com/runkrate/docs/blob/main/CONTRIBUTING.md) first. Product-wide bugs and ideas go to [hub](https://github.com/runkrate/hub).

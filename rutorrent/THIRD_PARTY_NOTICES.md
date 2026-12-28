@@ -1,6 +1,6 @@
 # Third-party notices — apps-extensions
 
-This repository vendors ruTorrent **extensions** (`rutorrent/ext/`) and **themes** (`rutorrent/themes/`) synced from upstream GitHub projects listed in `rutorrent/sources.yaml`.
+This repository vendors ruTorrent **extensions** (`rutorrent/ext/`) and **themes** (`rutorrent/themes/`) synced from upstream GitHub projects listed in `rutorrent/sources.yaml`. It also vendors official [Theme.Park](https://github.com/themepark-dev/theme.park) palettes listed in `themepark/sources.yaml`.
 
 ## KRATE packaging
 
@@ -17,6 +17,7 @@ Examples (non-exhaustive — run `find rutorrent -name 'LICENSE*' -o -name 'COPY
 | `rutorrent/ext/*`    | GPL-2.0 / GPL-3.0 / MIT (varies per plugin) |
 | `rutorrent/ext/mobile` | GPL-3.0-or-later ([krate-apps/ruTorrent-Mobile](https://github.com/krate-apps/ruTorrent-Mobile); derivative of Novik/ruTorrent `plugins/mobile`) — **replaces** the bundled core `mobile` plugin on KRATE hosts |
 | `rutorrent/themes/*` | GPL / MIT / project-specific                |
+| `<app>/themes/themepark-*` | MIT ([themepark-dev/theme.park](https://github.com/themepark-dev/theme.park)) |
 
 ## No unified license
 
