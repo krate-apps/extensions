@@ -50,15 +50,24 @@ def load_provenance(root: Path) -> dict[str, str]:
         "transmission/themes": "krate-apps/krate-theme",
     }
     sources_path = root / "rutorrent" / "sources.yaml"
-    if not sources_path.is_file():
-        return mapping
-    sources = load_yaml(sources_path)
-    for row in sources.get("plugins") or []:
-        if isinstance(row, dict) and row.get("target") and row.get("repo"):
-            mapping[f"rutorrent/ext/{row['target']}"] = str(row["repo"])
-    for row in sources.get("themes") or []:
-        if isinstance(row, dict) and row.get("target") and row.get("repo"):
-            mapping[f"rutorrent/themes/{row['target']}"] = str(row["repo"])
+    if sources_path.is_file():
+        sources = load_yaml(sources_path)
+        for row in sources.get("plugins") or []:
+            if isinstance(row, dict) and row.get("target") and row.get("repo"):
+                mapping[f"rutorrent/ext/{row['target']}"] = str(row["repo"])
+        for row in sources.get("themes") or []:
+            if isinstance(row, dict) and row.get("target") and row.get("repo"):
+                mapping[f"rutorrent/themes/{row['target']}"] = str(row["repo"])
+    themepark_path = root / "themepark" / "sources.yaml"
+    if themepark_path.is_file():
+        themepark = load_yaml(themepark_path)
+        repo = str(themepark.get("repo") or "themepark-dev/theme.park")
+        for app in themepark.get("apps") or []:
+            if not isinstance(app, dict) or not app.get("id"):
+                continue
+            for palette in themepark.get("palettes") or []:
+                if isinstance(palette, dict) and palette.get("id"):
+                    mapping[f"{app['id']}/themes/themepark-{palette['id']}"] = repo
     return mapping
 
 
