@@ -1,0 +1,103 @@
+name: upstream-sync
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, develop]
+    paths:
+      - "rutorrent/sources.yaml"
+      - "themepark/sources.yaml"
+      - ".github/scripts/sync-rutorrent-sources.sh"
+      - ".github/scripts/sync-themepark.py"
+      - ".github/scripts/sync-krate-theme.sh"
+      - ".github/workflows/upstream-sync.yml"
+  schedule:
+    - cron: "0 6 * * 1"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: upstream-sync
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: develop
+          fetch-depth: 0
+
+      - name: Install sync tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends git rsync python3 python3-yaml
+
+      - name: Sync upstream packs onto develop
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git fetch origin develop main
+          git checkout -B develop origin/develop
+
+          chmod +x .github/scripts/sync-rutorrent-sources.sh
+          chmod +x .github/scripts/sync-krate-theme.sh
+          .github/scripts/sync-rutorrent-sources.sh
+
+          theme_src="$(mktemp -d)"
+          git clone --depth 1 --branch main https://github.com/krate-apps/krate-theme.git "${theme_src}"
+          KRATE_THEME_ROOT="${theme_src}" .github/scripts/sync-krate-theme.sh
+          rm -rf "${theme_src}"
+
+          python3 .github/scripts/sync-themepark.py
+
+          git add -A
+          if git diff --staged --quiet; then
+            echo "No upstream changes to commit."
+          else
+            git commit \
+              -m "chore(packs): sync ruTorrent, Theme.Park, and Krate themes" \
+              -m "Refresh vendored ruTorrent plugins and themes, official Theme.Park palettes, and Krate client themes from their upstream sources."
+            git push origin develop
+          fi
+
+      - name: Promote develop to main and refresh develop
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git fetch origin develop main
+          ahead="$(git rev-list --count origin/main..origin/develop)"
+          if [[ "${ahead}" -eq 0 ]]; then
+            echo "develop is not ahead of main; nothing to promote."
+            exit 0
+          fi
+
+          pr="$(gh pr list --base main --head develop --state open --json number --jq '.[0].number // empty')"
+          if [[ -z "${pr}" ]]; then
+            gh pr create --base main --head develop \
+              --title "chore: promote develop to main" \
+              --body "Promote vendored extension and theme updates from develop into main. Weekly upstream sync writes to develop; merging this pull request publishes the signed App Store catalog from main."
+            pr="$(gh pr list --base main --head develop --state open --json number --jq '.[0].number // empty')"
+          fi
+
+          if [[ -z "${pr}" ]]; then
+            echo "ERROR: could not open or find the develop to main pull request" >&2
+            exit 1
+          fi
+
+          if gh pr merge "${pr}" --merge; then
+            git fetch origin main
+            git checkout -B develop origin/develop
+            git merge --no-edit origin/main
+            git push origin develop
+          else
+            echo "develop to main pull request #${pr} is open and waiting to merge."
+          fi
