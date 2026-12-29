@@ -1,0 +1,15 @@
+id: ext-rutorrent-logoff
+name: logoff
+description: An updated logoff plugin for ruTorrent. Forked from its original source and ported here for updates as loaded within the QuickBox Pro environment. Refactored to work with latest ru
+category: extensions
+kind: ext
+app: rutorrent
+pack_path: rutorrent/ext/logoff
+admin_only: true
+require: rutorrent
+tier: free
+install_mode: local
+links:
+  homepage: https://github.com/QuickBox/rutorrent_logoff
+  documentation: https://runkrate.com/docs
+  source: https://github.com/QuickBox/rutorrent_logoff

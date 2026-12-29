@@ -1,0 +1,15 @@
+id: ext-rutorrent-filemanager-media
+name: filemanager-media
+description: Extends File Manager plugin with media content view/create functionality
+category: extensions
+kind: ext
+app: rutorrent
+pack_path: rutorrent/ext/filemanager-media
+admin_only: true
+require: rutorrent
+tier: free
+install_mode: local
+links:
+  homepage: https://github.com/nelu/rutorrent-filemanager-media
+  documentation: https://runkrate.com/docs
+  source: https://github.com/nelu/rutorrent-filemanager-media

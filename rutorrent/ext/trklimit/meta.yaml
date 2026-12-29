@@ -1,0 +1,15 @@
+id: ext-rutorrent-trklimit
+name: trklimit
+description: The plug-in is intended to restrict upload on public trackers.
+category: extensions
+kind: ext
+app: rutorrent
+pack_path: rutorrent/ext/trklimit
+admin_only: true
+require: rutorrent
+tier: free
+install_mode: local
+links:
+  homepage: https://github.com/Pingblue/trklimit
+  documentation: https://runkrate.com/docs
+  source: https://github.com/Pingblue/trklimit

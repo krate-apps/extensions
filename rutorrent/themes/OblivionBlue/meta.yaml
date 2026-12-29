@@ -1,0 +1,15 @@
+id: theme-rutorrent-oblivion-blue
+name: OblivionBlue
+description: OblivionBlue theme for ruTorrent.
+category: themes
+kind: theme
+app: rutorrent
+pack_path: rutorrent/themes/OblivionBlue
+admin_only: false
+require: rutorrent
+tier: free
+install_mode: local
+links:
+  homepage: https://github.com/InAnimaTe/rutorrent-themes
+  documentation: https://runkrate.com/docs
+  source: https://github.com/InAnimaTe/rutorrent-themes

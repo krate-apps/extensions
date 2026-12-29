@@ -1,0 +1,15 @@
+id: ext-rutorrent-plimits
+name: plimits
+description: The plug-in is intended for restrict upload on public trackers.
+category: extensions
+kind: ext
+app: rutorrent
+pack_path: rutorrent/ext/plimits
+admin_only: true
+require: rutorrent
+tier: free
+install_mode: local
+links:
+  homepage: https://github.com/Micdu70/rutorrent-plimits
+  documentation: https://runkrate.com/docs
+  source: https://github.com/Micdu70/rutorrent-plimits
