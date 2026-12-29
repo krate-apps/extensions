@@ -1,6 +1,6 @@
 id: theme-jellyfin-themepark-overseerr
-name: Theme.Park Overseerr
-description: Theme.Park Overseerr theme for Jellyfin.
+name: Jellyfin Overseerr
+description: Overseerr theme for Jellyfin.
 category: themes
 kind: theme
 app: jellyfin

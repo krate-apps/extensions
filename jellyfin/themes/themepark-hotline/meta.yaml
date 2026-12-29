@@ -1,6 +1,6 @@
 id: theme-jellyfin-themepark-hotline
-name: Theme.Park Hotline
-description: Theme.Park Hotline theme for Jellyfin.
+name: Jellyfin Hotline
+description: Hotline theme for Jellyfin.
 category: themes
 kind: theme
 app: jellyfin

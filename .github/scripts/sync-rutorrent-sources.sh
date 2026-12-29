@@ -6,8 +6,25 @@ ROOT="$(cd "$(dirname "$0")/../.." && pwd)/rutorrent"
 YAML="${ROOT}/sources.yaml"
 declare -A REPO_CACHE=()
 
+save_pack_meta() {
+	local dest="$1" stash="$2"
+	if [[ -f "${dest}/meta.yaml" ]]; then
+		cp -a "${dest}/meta.yaml" "${stash}"
+	else
+		rm -f "${stash}"
+	fi
+}
+
+restore_pack_meta() {
+	local dest="$1" stash="$2"
+	if [[ -f "${stash}" && -d "${dest}" ]]; then
+		cp -a "${stash}" "${dest}/meta.yaml"
+	fi
+	rm -f "${stash}"
+}
+
 git_clone() {
-	local repo="$1" dest="$2" url clone_url branch token
+	local repo="$1" dest="$2" url clone_url branch token meta_stash
 	if [[ "${repo}" == http://* || "${repo}" == https://* || "${repo}" == git@* ]]; then
 		url="${repo}"
 	else
@@ -23,14 +40,18 @@ git_clone() {
 	branch="$(git ls-remote --symref "${clone_url}" HEAD 2>/dev/null |
 		awk '/^ref:/ { sub(/refs\/heads\//, "", $2); print $2; exit }')"
 	branch="${branch:-main}"
+	meta_stash="$(mktemp)"
+	save_pack_meta "${dest}" "${meta_stash}"
 	rm -rf "${dest}"
 	if ! git clone --depth 1 --branch "${branch}" "${clone_url}" "${dest}"; then
 		echo "sync-rutorrent-sources: git clone failed for ${repo} (branch=${branch})" >&2
 		echo "sync-rutorrent-sources: private sources need a .krate skip marker or a token that can read them" >&2
+		restore_pack_meta "${dest}" "${meta_stash}"
 		exit 128
 	fi
 	# Nested .git would make the parent repo record gitlinks (submodules) on commit.
 	rm -rf "${dest}/.git"
+	restore_pack_meta "${dest}" "${meta_stash}"
 }
 
 repo_checkout_dir() {
@@ -43,7 +64,7 @@ repo_checkout_dir() {
 }
 
 install_theme() {
-	local repo="$1" target="$2" path="$3" dest src
+	local repo="$1" target="$2" path="$3" dest src meta_stash
 	dest="${ROOT}/themes/${target}"
 	[[ -f "${dest}/.krate" ]] && return 0
 	if [[ -z "${path}" || "${path}" == "." ]]; then
@@ -55,9 +76,12 @@ install_theme() {
 		echo "sync-rutorrent-sources: missing ${path} in ${repo}" >&2
 		exit 1
 	}
+	meta_stash="$(mktemp)"
+	save_pack_meta "${dest}" "${meta_stash}"
 	rm -rf "${dest}"
 	cp -a "${src}" "${dest}"
 	rm -rf "${dest}/.git"
+	restore_pack_meta "${dest}" "${meta_stash}"
 }
 
 cleanup() {

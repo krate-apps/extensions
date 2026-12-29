@@ -1,6 +1,6 @@
 id: theme-jellyfin-themepark-dark
-name: Theme.Park Dark
-description: Theme.Park Dark theme for Jellyfin.
+name: Jellyfin Dark
+description: Dark theme for Jellyfin.
 category: themes
 kind: theme
 app: jellyfin

@@ -1,6 +1,6 @@
 id: theme-grafana-themepark-aquamarine
-name: Theme.Park Aquamarine
-description: Theme.Park Aquamarine theme for Grafana.
+name: Grafana Aquamarine
+description: Aquamarine theme for Grafana.
 category: themes
 kind: theme
 app: grafana

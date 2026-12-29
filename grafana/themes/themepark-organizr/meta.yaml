@@ -1,6 +1,6 @@
 id: theme-grafana-themepark-organizr
-name: Theme.Park Organizr
-description: Theme.Park Organizr theme for Grafana.
+name: Grafana Organizr
+description: Organizr theme for Grafana.
 category: themes
 kind: theme
 app: grafana

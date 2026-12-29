@@ -1,6 +1,6 @@
 id: theme-radarr-themepark-plex
-name: Theme.Park Plex
-description: Theme.Park Plex theme for Radarr.
+name: Radarr Plex
+description: Plex theme for Radarr.
 category: themes
 kind: theme
 app: radarr
