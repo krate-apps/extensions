@@ -111,10 +111,9 @@ Every Monday at 06:00 UTC, and whenever the source lists or sync scripts change,
 
 1. Refreshes ruTorrent plugins and themes from [`rutorrent/sources.yaml`](rutorrent/sources.yaml)
 2. Refreshes official Theme.Park palettes from [`themepark/sources.yaml`](themepark/sources.yaml)
-3. Refreshes Krate client themes from [`krate-apps/krate-theme`](https://github.com/krate-apps/krate-theme)
-4. Commits the result on `develop`, then opens or merges the `develop` → `main` pull request
+3. Commits the result on `develop`, then opens the `develop` → `main` pull request
 
-A push to `main` publishes the signed `EXTENSIONS_CATALOG.json` release. Krate client themes are also synced after a successful `krate-theme` CI run.
+A push to `main` publishes the signed `EXTENSIONS_CATALOG.json` release. Krate client themes are synced after a successful [`krate-theme`](https://github.com/krate-apps/krate-theme) CI run.
 
 Regenerate Theme.Park packs by hand with:
 
