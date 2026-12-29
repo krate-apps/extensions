@@ -9,7 +9,6 @@ on:
       - "themepark/sources.yaml"
       - ".github/scripts/sync-rutorrent-sources.sh"
       - ".github/scripts/sync-themepark.py"
-      - ".github/scripts/sync-krate-theme.sh"
       - ".github/workflows/upstream-sync.yml"
   schedule:
     - cron: "0 6 * * 1"
@@ -36,19 +35,9 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends git rsync python3 python3-yaml
 
-      - name: App token (krate-apps/krate-theme)
-        id: app-token
-        uses: actions/create-github-app-token@v3
-        with:
-          client-id: ${{ vars.KRATE_RELEASE_BOT_APP_ID || secrets.KRATE_RELEASE_BOT_APP_ID }}
-          private-key: ${{ secrets.KRATE_RELEASE_BOT_PRIVATE_KEY }}
-          owner: krate-apps
-          repositories: krate-theme
-
       - name: Sync upstream packs onto develop
         env:
           GH_TOKEN: ${{ github.token }}
-          THEME_TOKEN: ${{ steps.app-token.outputs.token }}
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
@@ -58,15 +47,7 @@ jobs:
           git checkout -B develop origin/develop
 
           chmod +x .github/scripts/sync-rutorrent-sources.sh
-          chmod +x .github/scripts/sync-krate-theme.sh
           .github/scripts/sync-rutorrent-sources.sh
-
-          theme_src="${RUNNER_TEMP}/krate-theme"
-          git clone --depth 1 --branch main \
-            "https://x-access-token:${THEME_TOKEN}@github.com/krate-apps/krate-theme.git" \
-            "${theme_src}"
-          KRATE_THEME_ROOT="${theme_src}" .github/scripts/sync-krate-theme.sh
-          rm -rf "${theme_src}"
 
           python3 .github/scripts/sync-themepark.py
 
@@ -75,8 +56,8 @@ jobs:
             echo "No upstream changes to commit."
           else
             git commit \
-              -m "chore(packs): sync ruTorrent, Theme.Park, and Krate themes" \
-              -m "Refresh vendored ruTorrent plugins and themes, official Theme.Park palettes, and Krate client themes from their upstream sources."
+              -m "chore(packs): sync ruTorrent and Theme.Park packs" \
+              -m "Refresh vendored ruTorrent plugins and themes, and official Theme.Park palettes, from their upstream sources."
             git push origin develop
           fi
 
@@ -105,11 +86,4 @@ jobs:
             exit 1
           fi
 
-          if gh pr merge "${pr}" --merge; then
-            git fetch origin main
-            git checkout -B develop origin/develop
-            git merge --no-edit origin/main
-            git push origin develop
-          else
-            echo "develop to main pull request #${pr} is open and waiting to merge."
-          fi
+          echo "develop to main pull request #${pr} is open and waiting to merge."
