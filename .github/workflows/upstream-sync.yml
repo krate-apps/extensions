@@ -36,9 +36,19 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends git rsync python3 python3-yaml
 
+      - name: App token (krate-apps/krate-theme)
+        id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ vars.KRATE_RELEASE_BOT_APP_ID || secrets.KRATE_RELEASE_BOT_APP_ID }}
+          private-key: ${{ secrets.KRATE_RELEASE_BOT_PRIVATE_KEY }}
+          owner: krate-apps
+          repositories: krate-theme
+
       - name: Sync upstream packs onto develop
         env:
           GH_TOKEN: ${{ github.token }}
+          THEME_TOKEN: ${{ steps.app-token.outputs.token }}
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
@@ -51,8 +61,10 @@ jobs:
           chmod +x .github/scripts/sync-krate-theme.sh
           .github/scripts/sync-rutorrent-sources.sh
 
-          theme_src="$(mktemp -d)"
-          git clone --depth 1 --branch main https://github.com/krate-apps/krate-theme.git "${theme_src}"
+          theme_src="${RUNNER_TEMP}/krate-theme"
+          git clone --depth 1 --branch main \
+            "https://x-access-token:${THEME_TOKEN}@github.com/krate-apps/krate-theme.git" \
+            "${theme_src}"
           KRATE_THEME_ROOT="${theme_src}" .github/scripts/sync-krate-theme.sh
           rm -rf "${theme_src}"
 
